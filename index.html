@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarker</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/Book.css">
+</head>
+
+<body>
+
+<div class="container my-5">
+
+  <!-- Title -->
+  <h1 class="book">Bookmarker</h1>
+
+  <!-- Main Content -->
+  <section class="main-content my-4 p-4">
+
+    <div class="phrse text-center mb-4">
+      <i class="fa-solid fa-bookmark"></i>
+      Bookmark your favorite sites
+      <i class="fa-solid fa-bookmark"></i>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label book-icon">
+        <i class="fa-solid fa-book"></i> Site Name
+      </label>
+      <input type="text" class="form-control" id="sitename" placeholder="Bookmark Name">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label book-icon">
+        <i class="fa-solid fa-link"></i> Site URL
+      </label>
+      <input type="text" class="form-control" id="siteurl" placeholder="Website URL">
+    </div>
+
+    <div class="text-center mt-4">
+      <button class="bttn" onclick="add()">Submit</button>
+    </div>
+
+  </section>
+
+  <!-- Table Header -->
+  <section class="end bg-light py-2">
+    <div class="table table-header">
+      <div>Index</div>
+      <div>Website Name</div>
+      <div>Visit</div>
+      <div>Delete</div>
+    </div>
+  </section>
+
+  <!-- Table Content -->
+  <section id="tableContent">
+    <!-- rows added by JS -->
+  </section>
+
+</div>
+
+<script src="JS/book.js"></script>
+</body>
+</html>
